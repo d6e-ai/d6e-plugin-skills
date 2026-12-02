@@ -30,10 +30,10 @@ Guides AI agents through creating d6e Plugins, including:
 AIエージェントによる d6e プラグイン作成をガイドします:
 
 - `template.yaml` マニフェストの構造と全フィールド
-- STF定義（**JS・Docker** ランタイム；`wasm` は実行時未対応 — スキル参照を確認）
+- STF定義 (**JS・Docker** ランタイム；`wasm` は実行時未対応 — スキル参照を確認)
 - ファイル、エフェクト、ワークフローのパッケージング
-- プロンプトの分離（template_prompt vs custom_prompt）
-- 配布: 手動インストール（Install from URL）、または `d6e-plugin` トピックを付けた公開GitHubリポジトリの自動マーケットプレイス掲載。認証済みステータスは d6e-plugin-registry で管理
+- プロンプトの分離 (template_prompt vs custom_prompt)
+- 配布: 手動インストール (Install from URL)、または `d6e-plugin` トピックを付けた公開GitHubリポジトリの自動マーケットプレイス掲載。認証済みステータスは d6e-plugin-registry で管理
 - セキュリティのベストプラクティス
 
 ## Installation / インストール
@@ -54,8 +54,8 @@ After installation, type `@skills` in Cursor Composer to verify `d6e-plugin-deve
 
 - **[template.yaml Specification](./docs/template-yaml-spec.md)** — Full field reference / 全フィールドリファレンス
 - **[Security Guidelines](./docs/security-guidelines.md)** — Security best practices for plugin authors / セキュリティガイドライン
-- **[Publishing Guide](./docs/publishing.md)** — Manual install (recommended for development) and marketplace listing via d6e-plugin-registry / 手動インストール（開発時推奨）と d6e-plugin-registry 経由のマーケットプレイス掲載
-- **[Local AI Agent Development](./docs/local-ai-development.md)** ([日本語版](./docs/local-ai-development.ja.md)) — Develop and test plugins from Codex / Claude Code / Cursor against a live d6e instance (auth, MCP, SQL, Drive, SaaS proxy, STF instant-run) / ローカルAIエージェント（Codex / Claude Code / Cursor）からd6eインスタンスに接続して開発・テストする方法
+- **[Publishing Guide](./docs/publishing.md)** — Manual install (recommended for development) and marketplace listing via d6e-plugin-registry / 手動インストール (開発時推奨) と d6e-plugin-registry 経由のマーケットプレイス掲載
+- **[Local AI Agent Development](./docs/local-ai-development.md)** ([日本語版](./docs/local-ai-development.ja.md)) — Develop and test plugins from Codex / Claude Code / Cursor against a live d6e instance (auth, MCP, SQL, Drive, SaaS proxy, STF instant-run) / ローカルAIエージェント (Codex / Claude Code / Cursor) からd6eインスタンスに接続して開発・テストする方法
 
 ## Examples / サンプル
 
@@ -104,14 +104,14 @@ npx ajv-cli validate -s schema/template.schema.json -d template.yaml
 
 - [d6e Platform](https://github.com/d6e-ai/d6e) — Main d6e repository / d6e メインリポジトリ
 - [d6e Plugin Marketplace](https://github.com/d6e-ai/d6e-plugin-marketplace) — Plugin catalog website / プラグインカタログサイト
-- [d6e Plugin Registry](https://github.com/d6e-ai/d6e-plugin-registry) — Marketplace listing data; submit a PR here to get listed / マーケットプレイス掲載データ（掲載はここへのPRで申請）
+- [d6e Plugin Registry](https://github.com/d6e-ai/d6e-plugin-registry) — Marketplace listing data; submit a PR here to get listed / マーケットプレイス掲載データ (掲載はここへのPRで申請)
 - [d6e Docker STF Skills](https://github.com/d6e-ai/d6e-docker-stf-skills) — Skills for Docker STF development / Docker STF 開発スキル
 - [skills.sh](https://skills.sh) — The Open Agent Skills Ecosystem / オープンAgent Skillsエコシステム
 
 ## Contributing / コントリビューション
 
 1. Fork the repository / リポジトリをフォーク
-2. Make changes (documentation improvements, new examples, bug fixes) / 変更を作成（ドキュメント改善、新しいサンプル、バグ修正）
+2. Make changes (documentation improvements, new examples, bug fixes) / 変更を作成 (ドキュメント改善、新しいサンプル、バグ修正)
 3. Create a Pull Request / プルリクエストを作成
 
 ## License
